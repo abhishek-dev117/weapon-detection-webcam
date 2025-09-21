@@ -1,0 +1,26 @@
+/* style.css - Custom styles for Weapon Detection Web UI */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.header {
+    margin-top: 30px;
+    text-align: center;
+}
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.alert-banner {
+    display: none;
+    width: 100%;
+    background-color: #dc3545;
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
