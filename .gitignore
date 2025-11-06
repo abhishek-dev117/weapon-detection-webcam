@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# YOLOv8 model files (download as needed)
+*.pt
+
+# Environment variables
+.env
+
+# Logs and databases
+*.log
+*.sqlite
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+.cache/
